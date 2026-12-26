@@ -116,15 +116,9 @@ graph TB
 
 ---
 
-## Demo Credentials
+## Demo Access
 
-> Try the live app at [hrms-system-ochre.vercel.app](https://hrms-system-ochre.vercel.app)
-
-| Role | Email | Password |
-|---|---|---|
-| Admin | admin@hrms.com | HrmsPass@2025 |
-| Manager | manager1@hrms.com | HrmsPass@2025 |
-| Employee | employee1@hrms.com | HrmsPass@2025 |
+Try the app at https://hrms-system-ochre.vercel.app/ . Demo access can be requested from the repository owner, or sign in with your own account. Demo credentials are not published in this README.
 
 ---
 
